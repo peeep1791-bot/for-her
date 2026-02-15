@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', cursive;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    max-width: 500px;
+    position: relative;
+}
+
+h1 {
+    color: #ff4d6d;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.buttons {
+    margin-top: 30px;
+    position: relative;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s ease;
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#yesBtn:hover {
+    background-color: #ff1e4d;
+}
+
+#noBtn {
+    background-color: #ccc;
+    position: absolute;
+}
+
+.message {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #ff4d6d;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>To The Most Beautiful Girl ❤️</h1>
+
+    <p>
+        I know things got worse, things felt sudden.  
+        Maybe I hurt you.  
+        But one thing is certain — I Love you Always.
+    </p>
+
+    <p>
+        I’m not perfect. I might mess up sometimes.  
+        But loving you? That’s the one thing I’m sure about.  
+        I don’t want silence between us.Do you remember this day ?
+    </p>
+
+    <p>
+        Can we start again? Will you talk to me? 🥺
+    </p>
+
+    <div class="buttons">
+        <button id="yesBtn">Yes 💖</button>
+        <button id="noBtn">No 🙈</button>
+    </div>
+
+    <div class="message" id="message"></div>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+const message = document.getElementById("message");
+
+noBtn.addEventListener("mouseover", function() {
+    const x = Math.random() * 300 - 150;
+    const y = Math.random() * 200 - 100;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+});
+
+yesBtn.addEventListener("click", function() {
+    message.innerHTML = "YAYYY! 💖 I promise to always cherish you and make you smile!";
+    document.body.style.background = "linear-gradient(135deg, #ff758c, #ff7eb3)";
+});
+</script>
+
+</body>
+</html>
